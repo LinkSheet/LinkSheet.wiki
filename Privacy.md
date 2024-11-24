@@ -1,7 +1,5 @@
-# Privacy
-
 LinkSheet does not track the user in any way. LinkSheet always uses common browser headers and never
-includes device information when sending web-requests, but due to the nature of the internet, your
+includes device information when sending web-requests, but due to the nature of how the internet works, your
 public IP address is not hidden.
 
 ## Features connecting to the internet locally
