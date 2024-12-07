@@ -1,0 +1,3 @@
+# Xiaomi/MIUI
+
+Xiaomi ships a heavily modified Android version called MIUI, which amongst being [hilariously insecure](https://blog.oversecured.com/20-Security-Issues-Found-in-Xiaomi-Devices/) also imposes [insane restrictions on apps](https://dontkillmyapp.com/xiaomi) in unpredictable ways, which may also apply to LinkSheet. More specifically, various actions available from LinkSheet's bottom sheet (e.g. "Share link") may not work "out of the box" - fortunately, permission to "Open new windows while in background" can be granted from settings to fix these issues - LinkSheet displays an alert if this permission is not granted.
