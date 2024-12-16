@@ -1,6 +1,6 @@
-# Experiment default changelog
+## Experiment default changelog
 
-## 2024-12-16
+### 2024-12-16
 
 * `Improved intent resolver` is updated to `true` on existing installs
 * `Ignore accidental taps while sheet is animating` is updated to `true` on existing installs
