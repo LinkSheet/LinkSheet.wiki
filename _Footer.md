@@ -1,3 +1,0 @@
-* [9to5Google - Android 12 DP3: ‘Verified links’ open directly in apps instead of showing ‘open with’ dialog](https://9to5google.com/2021/04/21/android-12-verified-links)
-* [Android Developers Blog - Android 12 Developer Preview 3](https://android-developers.googleblog.com/2021/04/android-12-developer-preview-3.html)
-* [Android Developers - App Links](https://developer.android.com/training/app-links)
