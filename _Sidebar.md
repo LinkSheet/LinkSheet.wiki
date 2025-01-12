@@ -1,5 +1,6 @@
 ## General
-1. [[Privacy]]
+1. [[Usage-Guide]]
+2. [[Privacy]]
 
 ## Nightly
 1. [[Experiments]]
