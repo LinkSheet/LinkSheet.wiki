@@ -1,5 +1,5 @@
 ## General
-1. [[Usage-Guide]]
+1. [[Usage guide]]
 2. [[Privacy]]
 
 ## Nightly
