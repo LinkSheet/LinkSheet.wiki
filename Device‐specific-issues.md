@@ -5,4 +5,4 @@ Xiaomi ships a heavily modified version of Android called MIUI, which [implement
 
 To disable these restrictions, LinkSheet has to be granted the "Open new windows in background" permission, which is available from the Settings app. 
 
-LinkSheet will display an alert on Xiaomi devices, should the permission not be granted, and prompt the user to grant the permission.
+LinkSheet will display an alert on Xiaomi devices if the permission has not been granted, prompting the user to grant it.
