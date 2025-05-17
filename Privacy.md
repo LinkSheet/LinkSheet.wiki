@@ -89,3 +89,7 @@ is required to debug an issue. Logcats should not be published publicly.
 ## Exports
 
 When exporting LinkSheet settings, you can select to export the log key. Please make sure not to share exports containing log keys with other people as the key may be sensitive information.
+
+## Remote config
+
+LinkSheet periodically updates internal configuration and documentation content via its API hosted on [Cloudflare](cloudflare.com). No identifying information except for the LinkSheet version is transmitted. 
