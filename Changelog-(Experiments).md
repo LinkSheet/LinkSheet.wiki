@@ -1,3 +1,11 @@
+### 2025-08-03
+
+* `Expressive loading indicator` is updated to `true` on existing installs 
+
+### 2025-07-29
+
+* `Open Graph preview` and `Disable preview if referrer is browser` have been moved to regular preferences under `Settings` -> `Links` -> `Show url preview`
+
 ### 2024-12-29
 
 * `Improved intent resolver` has been removed as the experiment is now the default behavior, with the old implementation being removed
