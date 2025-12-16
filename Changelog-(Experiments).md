@@ -1,10 +1,18 @@
+### 2025-12-15
+
+* `Auto-expand bottom sheet fully` has been moved to `Settings` » `Bottom sheet` » `Expand fully`
+* `Double tap url to open app` has been moved to `Settings` » `Bottom sheet` » `Double-tap url`
+* `Hide referring app from results in bottom sheet` has been moved to `Settings` » `Bottom sheet` » `Hide referring app`
+* `Auto-launch single browser` has been moved to `Settings` » `Apps & Browsers` » `Browser mode` » `Auto launch single browser`
+* `Expressive loading indicator` is now the default an can no longer be toggled off
+
 ### 2025-08-03
 
 * `Expressive loading indicator` is updated to `true` on existing installs 
 
 ### 2025-07-29
 
-* `Open Graph preview` and `Disable preview if referrer is browser` have been moved to regular preferences under `Settings` -> `Links` -> `Show url preview`
+* `Open Graph preview` and `Disable preview if referrer is browser` have been moved to regular preferences under `Settings` » `Links` » `Show url preview`
 
 ### 2024-12-29
 
