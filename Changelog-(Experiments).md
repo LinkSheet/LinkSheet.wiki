@@ -5,6 +5,7 @@
 * `Hide referring app from results in bottom sheet` has been moved to `Settings` » `Bottom sheet` » `Hide referring app`
 * `Auto-launch single browser` has been moved to `Settings` » `Apps & Browsers` » `Browser mode` » `Auto launch single browser`
 * `Expressive loading indicator` is now the default an can no longer be toggled off
+* `Manual redirect resolving` has been moved to `Settings` » `Links` » `Follow redirects`
 
 ### 2025-08-03
 
