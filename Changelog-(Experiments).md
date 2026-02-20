@@ -6,7 +6,7 @@ First available in `2026022002`
 * `Double tap url to open app` has been moved to `Settings` » `Bottom sheet` » `Double-tap url`
 * `Hide referring app from results in bottom sheet` has been moved to `Settings` » `Bottom sheet` » `Hide referring app`
 * `Auto-launch single browser` has been moved to `Settings` » `Apps & Browsers` » `Browser mode` » `Auto launch single browser`
-* `Expressive loading indicator` is now the default an can no longer be toggled off
+* `Expressive loading indicator` is now the default and can no longer be toggled off
 * `Manual redirect resolving` has been moved to `Settings` » `Links` » `Follow redirects`
 * `Aggressive follow redirects` has been moved to `Settings` » `Links` » `Follow redirects`
 
