@@ -6,6 +6,12 @@ First available in `TODO`
 * `Shizuku` » `Enable Shizuku` is updated to `true` on existing and new installs 
 * `LibRedirect` » `Custom instances` is updated to `true` on existing and new installs 
 
+### 2026-10-29
+
+First available in `2026110806`
+
+* `Logging` » `Disable log persistence` has been moved to `Settings` » `Privacy` » `Incognito-Mode` » `Disable log persistence`
+
 ### 2025-12-15
 
 First available in `2026022002`
