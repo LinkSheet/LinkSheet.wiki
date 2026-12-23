@@ -1,6 +1,6 @@
 ### 2026-12-21
 
-First available in `TODO`
+First available in `2026122304`
 
 * `New verified link handlers page` » `Enable new VLH page` is updated to `true` on existing and new installs
 * `Shizuku` » `Enable Shizuku` is updated to `true` on existing and new installs 
