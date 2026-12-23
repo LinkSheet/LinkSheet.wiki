@@ -1,3 +1,11 @@
+### 2026-12-21
+
+First available in `TODO`
+
+* `New verified link handlers page` » `Enable new VLH page` is updated to `true` on existing and new installs
+* `Shizuku` » `Enable Shizuku` is updated to `true` on existing and new installs 
+* `LibRedirect` » `Custom instances` is updated to `true` on existing and new installs 
+
 ### 2025-12-15
 
 First available in `2026022002`
